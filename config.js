@@ -1,0 +1,30 @@
+window.TRAINING_CONFIG = {
+  appTitle: "Catalyst Training Mode",
+  mode: "practice",
+  totalDurationSeconds: 60 * 60,
+  questionsPerSection: 25,
+  reviewEnabled: true,
+  explanationsEnabled: true,
+  allowResume: true,
+  randomizeQuestions: false,
+  randomizeOptions: false,
+  passMarkPercentage: 50,
+  currentAffairsReviewCycleDays: 30,
+  theme: {
+    bg: "#08150f",
+    bg2: "#0d2018",
+    panel: "rgba(255,255,255,.08)",
+    panel2: "rgba(255,255,255,.12)",
+    line: "rgba(255,255,255,.12)",
+    text: "#ecfff6",
+    muted: "#b6d8c5",
+    green: "#16a34a",
+    green2: "#22c55e",
+    emerald: "#10b981",
+    yellow: "#fbbf24",
+    blue: "#3b82f6",
+    danger: "#ef4444",
+    grey: "#6b7280",
+    shadow: "0 20px 50px rgba(0,0,0,.28)"
+  }
+};
